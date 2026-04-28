@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Study Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📚 AI Study Assistant</h1>
+
+<!-- AI Q&A -->
+<section>
+  <h2>Ask AI</h2>
+  <input id="question" placeholder="Ask something..." />
+  <button onclick="askAI()">Ask</button>
+  <p id="answer"></p>
+</section>
+
+<!-- Flashcards -->
+<section>
+  <h2>Flashcards</h2>
+  <input id="front" placeholder="Question">
+  <input id="back" placeholder="Answer">
+  <button onclick="addFlashcard()">Add</button>
+  <ul id="flashcardList"></ul>
+</section>
+
+<!-- Quiz -->
+<section>
+  <h2>Quiz</h2>
+  <input id="topic" placeholder="Enter topic">
+  <button onclick="generateQuiz()">Generate</button>
+  <div id="quiz"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
